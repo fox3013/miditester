@@ -256,6 +256,11 @@
 				DEVELOPMENT_TEAM = R5M96W77PC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBonjourServices = (
+					"_apple-midi._udp",
+				);
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Miditester needs local network access to advertise and discover RTP-MIDI peers.";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Miditester uses Bluetooth to advertise MIDI sessions.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -289,6 +294,11 @@
 				DEVELOPMENT_TEAM = R5M96W77PC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBonjourServices = (
+					"_apple-midi._udp",
+				);
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Miditester needs local network access to advertise and discover RTP-MIDI peers.";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Miditester uses Bluetooth to advertise MIDI sessions.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
